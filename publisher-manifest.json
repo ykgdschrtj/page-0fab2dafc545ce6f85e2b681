@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0405aa6a01608edde3b1d97a",
+  "owner": "ykgdschrtj",
+  "repo": "page-0fab2dafc545ce6f85e2b681",
+  "title": "可可云(kekeyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0fab2dafc545ce6f85e2b681",
+      "a": "可可云(kekeyun)",
+      "b": "稳定全球clash加速器",
+      "entity": "可可云(kekeyun)",
+      "brand": "可可云(kekeyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3b323893d37c44e6394edbfe8700ec47ab769be9290ea3a9336eb69f1c6d8b2a",
+      "content": {
+        "primary_entity": "可可云(kekeyun)",
+        "keyword1": "可可云(kekeyun)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Windows、macOS、iOS、Android 与路由器端按设备选择客户端，参考对应订阅导入说明完成配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先明确设备数量和流量需求，再对照三档套餐选一个最贴合日常使用的版本。",
+          "AI_CLOSING_TITLE": "马上开始套餐对比",
+          "AI_DESCRIPTION": "，围绕设备数量、流量额度和线路偏好来选套餐，基础版适合日常轻量使用，旗舰版带 IPLC 专线更适合游戏与流媒体，团队版面向多设备与小团队协作场景。",
+          "AI_FEATURES_INTRO": "套餐选择、设备需求与订阅周期是使用可可云时最关键的三件事。",
+          "AI_FEATURES_TITLE": "选择套餐要看什么",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合单人日常浏览与轻量流媒体；旗舰版每月 300GB、支持 5 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版带 IPLC 专线游戏加速与全节点原生流媒体解锁，团队版提供每月 1000GB 与 20 台设备，按需选择在线数量。",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，订阅周期越长单月成本越平稳，可按使用时长灵活决定。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选版本",
+          "AI_FEATURE_TITLE_2": "按线路与场景选线路",
+          "AI_FEATURE_TITLE_3": "按周期决定付费方式",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按三步走即可。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "可可云提供多档订阅套餐，覆盖单设备到小团队的日常使用，流量、设备数量与线路类型按版本区分，便于按实际需要挑选。",
+          "AI_HERO_SUBTITLE": "按需选套餐，多端订阅配置",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付方案降低单月成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，先看流量与设备数再决定。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "先确认自己常用设备数量与每月大致流量，再对照基础版、旗舰版、团队版的额度做筛选。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，包括同时在线设备数、线路类型与是否包含流媒体或游戏加速权益。",
+          "AI_STEP_TEXT_3": "拿到订阅后，依对应客户端文档导入订阅链接，按说明完成配置即可开始使用。",
+          "AI_STEP_TITLE_1": "确定需求选套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置",
+          "AI_VISUAL_TITLE": "可可云套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 2 台设备、每月流量需求在 100GB 以内的个人用户；若经常观看流媒体或玩外服游戏，旗舰版的 300GB 流量与 IPLC 专线更合适。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出限制可能导致新设备无法连接，建议按实际设备数量选择。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中新建订阅，粘贴服务商提供的订阅链接后更新节点列表即可。不同客户端导入方式略有差异，可参考各客户端的使用文档。",
+          "AI_FAQ_ANSWER_4": "可以。三个套餐均提供按年付价格，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，比按月支付更节省。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，均针对低延迟场景做了线路调整，实际体验受本地网络影响。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号最多几台设备同时用？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "支持按年付费吗？",
+          "AI_FAQ_QUESTION_5": "游戏加速有专门线路吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "12krvi.cn",
+    "host": "12krvi.cn"
+  },
+  "file_hashes": {
+    "index.html": "79a4bed897b73ffb1a89a048c78e088c0e925b68545a458ba60de596ae54e52f",
+    "sitemap.xml": "c4f005879cc28706087846b363d1ce26a8710015f2ce7984efc3b3f10eb809ed",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "106b3128a4c4acc4a350d129d58e5ccb7588218b9b65f367aafa009eecab97f5",
+    "robots.txt": "552fef2af15d0794d627567b6b4494b78009492f92fb501ddfc5b1b7facbefba",
+    "622d63f214734a89c011c9500bed36a6.txt": "65ca86147ec7d35bbc2380298d6c444c54ef29122006934c45adaac24d3f7a62"
+  },
+  "revision": "06c890c38ba9557172dc955d7f73d4ede02aa88e7ccb269591f120665b0b5453"
+}
